@@ -5,7 +5,7 @@
 
 -  Building:
    * [watchR-ai](https://github.com/jiya2401/watchR.ai) - an autonomous AI agent connecting LLMs, retrieval pipelines, and async workflows into systems that actually reason
-   * [TRUSTLOOP AI](https://github.com/Xorvena/trustloop-ai) with [@Xorvena](https://github.com/Xorvena) - a governance layer that lets AI agents shop within spending limits and human approvals (work in progress)
+   * [trustloop-ai](https://github.com/Xorvena/trustloop-ai) with [@Xorvena](https://github.com/Xorvena) - a governance layer that lets AI agents shop within spending limits and human approvals (work in progress)
 -  **[GSSoC 2026 Contributor](https://gssoc.girlscript.org/profile/ca03dd92-4914-440b-9c1f-144613b9abb0)** - where I explored open source workflows
 -  Currently leveling up in Applied AI, AI Agents & ML Systems
 
